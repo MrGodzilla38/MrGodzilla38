@@ -9,9 +9,9 @@
 <table align="center">
   <tr>
     <td align="center" width="50%">
-      <a href="https://github.com/MrGodzilla38/averion-launcher">
-        <img src="https://raw.githubusercontent.com/MrGodzilla38/MrGodzilla38/main/averion.png" alt="Averion Launcher" width="120" />
-        <br /><b>Averion Launcher</b>
+      <a href="[https://github.com/MrGodzilla38/averion-launcher](https://github.com/Averneth-net/averneth-launcher)">
+        <img src="https://raw.githubusercontent.com/MrGodzilla38/MrGodzilla38/main/averion.png" alt="Averneth Launcher" width="120" />
+        <br /><b>Averneth Launcher</b>
       </a>
       <br /><br />
       <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust" />
