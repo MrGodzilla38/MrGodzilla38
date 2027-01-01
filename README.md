@@ -10,7 +10,7 @@
   <tr>
     <td align="center" width="50%">
       <a href="https://github.com/Averneth-net/averneth-launcher">
-        <img src="https://raw.githubusercontent.com/MrGodzilla38/MrGodzilla38/main/averion.png" alt="Averneth Launcher" width="120" />
+        <img src="https://raw.githubusercontent.com/MrGodzilla38/MrGodzilla38/main/averneth.png" alt="Averneth Launcher" width="120" />
         <br /><b>Averneth Launcher</b>
       </a>
       <br /><br />
