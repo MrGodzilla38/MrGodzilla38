@@ -30,22 +30,30 @@
 ---
 
 ### 📊 GitHub Stats
+
 <table align="center">
   <tr>
     <td valign="top">
-      <img src="https://github-readme-streak-stats-eight.vercel.app/?user=MrGodzilla38&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+      <img src="https://github-stats-extended.vercel.app/api?username=MrGodzilla38&role=OWNER,ORGANIZATION_MEMBER,COLLABORATOR&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
       <br />
-      <img src="https://github-readme-stats-fast.vercel.app/api?username=MrGodzilla38&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
+      <img src="https://github-readme-streak-stats-eight.vercel.app/?user=MrGodzilla38&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
     </td>
     <td valign="top" align="center">
-      <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=MrGodzilla38&layout=pie&theme=tokyonight&hide_border=true" alt="Top Languages" />
+      <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=MrGodzilla38&role=OWNER,ORGANIZATION_MEMBER,COLLABORATOR&layout=pie&theme=tokyonight&hide_border=true" alt="Top Languages" />
     </td>
   </tr>
 </table>
+
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MrGodzilla38/MrGodzilla38/output/github-snake-dark.svg" />
-    <img src="https://raw.githubusercontent.com/MrGodzilla38/MrGodzilla38/output/github-snake.svg" alt="snake animation" />
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/MrGodzilla38/MrGodzilla38/output/github-snake-dark.svg"
+    />
+    <img
+      src="https://raw.githubusercontent.com/MrGodzilla38/MrGodzilla38/output/github-snake.svg"
+      alt="GitHub Snake Animation"
+    />
   </picture>
 </p>
 
